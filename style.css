@@ -1,0 +1,52 @@
+body {
+  background: #0f0f0f;
+  color: #0ff;
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+  padding: 2rem;
+}
+
+textarea {
+  width: 80%;
+  height: 100px;
+  background: #1a1a1a;
+  color: #fff;
+  border: 1px solid #0ff;
+  border-radius: 10px;
+  margin: 10px 0;
+  padding: 10px;
+  resize: none;
+}
+
+button {
+  background: #0ff;
+  color: #000;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  box-shadow: 0 0 15px #0ff;
+  transform: scale(1.05);
+}
+
+#notesContainer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 1rem;
+}
+
+.note {
+  background: #1a1a1a;
+  color: #0ff;
+  border: 1px solid #0ff;
+  margin: 10px;
+  padding: 15px;
+  border-radius: 10px;
+  width: 200px;
+  box-shadow: 0 0 10px #0ff;
+}
